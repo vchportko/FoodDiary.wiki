@@ -1,0 +1,1 @@
+The main idea of the project is creating an application, that will allow user to input and save products, that were eaten during the day. User also will be able to edit information and revise statistics for the last week, month or year.
